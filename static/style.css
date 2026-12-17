@@ -1,0 +1,49 @@
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f0f2f5;
+    margin: 0;
+    padding: 20px;
+    min-height: 200vh;
+}
+/* 1. Define como a animação acontece */
+@keyframes entrarDeslizando {
+    from {
+        opacity: 0;                /* Começa invisível */
+        transform: translateY(40px); /* Começa 40px mais para baixo */
+    }
+    to {
+        opacity: 1;                /* Termina visível */
+        transform: translateY(0);    /* Termina na posição normal */
+    }
+}
+
+.pegarDados {
+    max-width: 500px;
+    margin: 40px auto;
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+    animation: entrarDeslizando 1.8s cubic-bezier(0.22, 1, 0.36, 1) 0.3s backwards;
+}
+
+.pegarDados input {
+    width: 75%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+}
+
+.pegarDados button {
+    padding: 10px 15px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.pegarDados button:hover {
+    background-color: #0056b3;
+}

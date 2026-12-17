@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+<<<<<<< HEAD
+</head>
+<body>
+        <form method="POST">
+        <input type="text" name="prompt" placeholder="Digite seu prompt..." required>
+        <button type="submit">Send</button>
+    </form>
+
+    {% if resposta %}
+        <div>{{ resposta | safe }}</div>
+    {% endif %}
+=======
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="pegarDados">
+        <form method="POST">
+        <input type="text" name="prompt" placeholder="Digite seu prompt..." required>
+        <button type="submit">Send</button>
+        </form> 
+    </div>
+    {% if resposta %}
+        <div>{{ resposta | safe }}</div>
+    {% endif %}
+    <script>
+    window.addEventListener('scroll', function() {
+        const scrollY = window.scrollY; // Quanto você rolou para baixo
+        const botao = document.querySelector('.pegarDados button');
+
+        // Move o botão a 30% da velocidade da rolagem (efeito parallax)
+        botao.style.transform = `translateY(${scrollY * 0.3}px)`;
+    });
+</script>
+>>>>>>> Testes
+</body>
+</html>
